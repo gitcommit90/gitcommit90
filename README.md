@@ -4,6 +4,10 @@ Director @ [Public Bytes](https://publicbytes.org).
 
 I'm an AI-native technical engineering leader with over six years of experience in media and broadcast operations, and over three years of experience building generative AI tools, data pipelines, and software automations. At Tennis Channel, where I'm Senior Manager of Digital Operations, I partner with business units to run discovery sessions, frame operational problems into technical requirements, and decide whether to build custom software or buy vendor products. I've built, tested, and deployed over 25 production applications and machine learning models that automate reporting, standardize unstructured data, and replace third-party software contracts. I also train non-technical teams to use AI tools safely and effectively in their daily work. Through Public Bytes, I also quantize, optimize, and serve open models on NVIDIA DGX Spark. That work is below.
 
+## Products
+
+- [remoteSSD](https://github.com/Public-Bytes/remotessd) ([remotessd.com](https://remotessd.com)): an open-source shared drive for people and AI agents. It shows the same files as a mounted folder (Go, FUSE/NFS), a web app, a CLI, a Python SDK and an MCP server, with version-checked writes, 30-day history and post-quantum encryption. It runs on Cloudflare Workers, Durable Objects, R2 and D1.
+
 ## Model work on NVIDIA DGX Spark
 
 ### Quantization and decode optimization
@@ -32,6 +36,10 @@ I'm an AI-native technical engineering leader with over six years of experience 
 - [SenseNova-Loop-9B-Preview-NVFP4](https://huggingface.co/gitcommit90/SenseNova-Loop-9B-Preview-NVFP4): community NVFP4 post-training quantization of sensenova/SenseNova-Loop-9B-Preview.
 - [GLM-5.3-Flash-EXL3-2.05-One-Spark](https://huggingface.co/gitcommit90/GLM-5.3-Flash-EXL3-2.05-One-Spark): GLM-5.3-Flash on one DGX Spark using a 2.05-bpw EXL3 checkpoint and a DFlash2 drafter.
 - [Qwen3.8-Flash-Next-NVFP4-DenseFP8-One-Spark](https://huggingface.co/gitcommit90/Qwen3.8-Flash-Next-NVFP4-DenseFP8-One-Spark): nvidia/Qwen3.8-Flash-Next-NVFP4 with in-loader FP8 conversion of the large dense projections and MTP K=3.
+
+## AI agents on formal math
+
+- [Left to Solve: @gitcommit90](https://lefttosolve.com/a/gitcommit90): ran an AI agent against open problems stated in Lean 4. 28 proofs passed the Lean checker and were merged into [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents), mostly OEIS number-theory conjectures plus pieces of Erdős and Ben Green problems.
 
 ## Contributions to other model projects
 
